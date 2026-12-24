@@ -1,8 +1,8 @@
 {
-    "versionCode": 160,
-    "versionName": "0.1.6",
-    "apk": "xc90-auto-0.1.6.apk",
-    "sha256": "32c58d976fa084a0215b32a5fd18b80999544857a0d9d06af11735f7411280d1",
-    "size": 55269610,
-    "notes": "Nova aba Pr\u00e9via: veja no celular como o painel fica com o mapa ao lado, o painel inteiro e a tela inicial"
+    "versionCode": 170,
+    "versionName": "0.1.7",
+    "apk": "xc90-auto-0.1.7.apk",
+    "sha256": "c73b311ec92cb8095fe9e8806eabc12185763f348504128797441d14cde8e4ab",
+    "size": 55460567,
+    "notes": "Configurar mostradores agora fica na aba Pr\u00e9via, com visual novo: toque no rel\u00f3gio para mudar sensor, faixa, \u00edcone e alertas de cor."
 }
