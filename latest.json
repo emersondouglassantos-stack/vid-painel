@@ -1,8 +1,8 @@
 {
-    "versionCode": 250,
-    "versionName": "0.2.5",
-    "apk": "xc90-auto-0.2.5.apk",
-    "sha256": "5a5d4356b7f4598634816faf7c926b896ae9959878b09df0bf0c92caa1187961",
-    "size": 55425492,
-    "notes": "Nova tela Rota: a pr\u00f3xima curva do Waze, a m\u00fasica do Spotify com capa e bot\u00f5es, e os dados do carro, tudo junto."
+    "versionCode": 260,
+    "versionName": "0.2.6",
+    "apk": "xc90-auto-0.2.6.apk",
+    "sha256": "3f57fae9a5f0f5360b3bcdb4f538169acdcbcd439e9cae333be39e431b139b55",
+    "size": 55434460,
+    "notes": "Bot\u00e3o Zerar viagem no carro e no celular: guarda a viagem atual no hist\u00f3rico e recome\u00e7a do zero."
 }
