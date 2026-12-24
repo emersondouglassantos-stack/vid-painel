@@ -1,8 +1,8 @@
 {
-    "versionCode": 240,
-    "versionName": "0.2.4",
-    "apk": "xc90-auto-0.2.4.apk",
-    "sha256": "ef67055e770cd161885dbe6e6e1ce2431bf5ef7edb2ee129ab536d351a8ea2cb",
-    "size": 55384084,
-    "notes": "Tela do carro refeita: menu lateral com In\u00edcio, Painel, Viagem, Telemetria e Diagn\u00f3stico ocupando a tela toda. Carro animado, letras maiores, dados da viagem e falhas do carro lidas em tempo real pelo OBD2."
+    "versionCode": 250,
+    "versionName": "0.2.5",
+    "apk": "xc90-auto-0.2.5.apk",
+    "sha256": "5a5d4356b7f4598634816faf7c926b896ae9959878b09df0bf0c92caa1187961",
+    "size": 55425492,
+    "notes": "Nova tela Rota: a pr\u00f3xima curva do Waze, a m\u00fasica do Spotify com capa e bot\u00f5es, e os dados do carro, tudo junto."
 }
