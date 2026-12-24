@@ -1,8 +1,8 @@
 {
-    "versionCode": 140,
-    "versionName": "0.1.4",
-    "apk": "xc90-auto-0.1.4.apk",
-    "sha256": "10289a7f936640a231123c4f0191d16159ccaeeb750035c749cd6a3f15a52bc8",
-    "size": 54669483,
-    "notes": "\u00cdcone novo com a XC90"
+    "versionCode": 150,
+    "versionName": "0.1.5",
+    "apk": "xc90-auto-0.1.5.apk",
+    "sha256": "bf2442ee76a0343ba49a52c435f01564c18c94a64af65a0450683e4f023eda49",
+    "size": 55126501,
+    "notes": "Tela inicial para o carro: painel, pr\u00f3xima curva do Waze e do Maps, telemetria completa e seus aplicativos"
 }
