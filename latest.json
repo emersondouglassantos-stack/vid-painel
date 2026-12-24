@@ -1,8 +1,8 @@
 {
-    "versionCode": 180,
-    "versionName": "0.1.8",
-    "apk": "xc90-auto-0.1.8.apk",
-    "sha256": "9263063abab61dc42e7b4ccf6c578b836720ee58fec46786287c7dabf3bbfdf5",
-    "size": 55715071,
-    "notes": "App do celular refeito: Cockpit, Telemetria, Viagem, Sa\u00fade e Mais, com hist\u00f3rico de viagens"
+    "versionCode": 190,
+    "versionName": "0.1.9",
+    "apk": "xc90-auto-0.1.9.apk",
+    "sha256": "be34ee23ec2b369fc1180369acad730366c3f977d9d2791498084d2638006963",
+    "size": 55732459,
+    "notes": "Corrige sensores que sumiam no carro, refaz o cart\u00e3o ao lado do Waze sem cortes e escurece o painel sobre a capa da m\u00fasica"
 }
