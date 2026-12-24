@@ -1,8 +1,8 @@
 {
-    "versionCode": 150,
-    "versionName": "0.1.5",
-    "apk": "xc90-auto-0.1.5.apk",
-    "sha256": "bf2442ee76a0343ba49a52c435f01564c18c94a64af65a0450683e4f023eda49",
-    "size": 55126501,
-    "notes": "Tela inicial para o carro: painel, pr\u00f3xima curva do Waze e do Maps, telemetria completa e seus aplicativos"
+    "versionCode": 160,
+    "versionName": "0.1.6",
+    "apk": "xc90-auto-0.1.6.apk",
+    "sha256": "32c58d976fa084a0215b32a5fd18b80999544857a0d9d06af11735f7411280d1",
+    "size": 55269610,
+    "notes": "Nova aba Pr\u00e9via: veja no celular como o painel fica com o mapa ao lado, o painel inteiro e a tela inicial"
 }
