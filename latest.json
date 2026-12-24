@@ -1,8 +1,8 @@
 {
-    "versionCode": 220,
-    "versionName": "0.2.2",
-    "apk": "xc90-auto-0.2.2.apk",
-    "sha256": "494d7280e40d71388b5572d47735c2594c6208213bf1ce2f4fc5360ba37f104e",
-    "size": 55923071,
-    "notes": "In\u00edcio com manobras, m\u00fasica e temperatura da cidade; cart\u00f5es do In\u00edcio podem ser ocultados e ordenados pelo celular"
+    "versionCode": 230,
+    "versionName": "0.2.3",
+    "apk": "xc90-auto-0.2.3.apk",
+    "sha256": "99f97721495fc6cdca72ab9b22a981ccd940eb56aca5a940c25e25d49f4e7269",
+    "size": 55136792,
+    "notes": "Corrigido o fechamento do aplicativo ao abrir o In\u00edcio no Android Auto. O Xc90 Cart\u00e3o foi retirado: se ele ainda estiver no celular, desinstale-o."
 }
