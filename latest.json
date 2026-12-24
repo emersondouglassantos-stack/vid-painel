@@ -1,8 +1,8 @@
 {
-    "versionCode": 130,
-    "versionName": "0.1.3",
-    "apk": "xc90-auto-0.1.3.apk",
-    "sha256": "d6beb5d1cc0576c8c7c223915de1df9488483b9858bc906c0f56f6bb31e5a6cc",
-    "size": 55465768,
-    "notes": "Nome novo: Xc90 Auto. O app agora se atualiza sozinho."
+    "versionCode": 140,
+    "versionName": "0.1.4",
+    "apk": "xc90-auto-0.1.4.apk",
+    "sha256": "10289a7f936640a231123c4f0191d16159ccaeeb750035c749cd6a3f15a52bc8",
+    "size": 54669483,
+    "notes": "\u00cdcone novo com a XC90"
 }
